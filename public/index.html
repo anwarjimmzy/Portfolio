@@ -1,0 +1,143 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="utf-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1" />
+  <title>Anwar Jimale – Portfolio</title>
+  <link rel="stylesheet" href="./styles.css" />
+  <link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;600;700;800&display=swap" rel="stylesheet" />
+</head>
+<body>
+  <header>
+    <div class="container nav">
+      <div class="brand">
+        <img src="./assets/Future-Engineers-Program-80.jpg" alt="Fasttrack Technology Academy Logo" class="logo-img" />
+        <span>Anwar Jimale</span>
+      </div>
+      <div class="tabs">
+        <button class="tab-btn" aria-selected="true" data-tab="about">About</button>
+        <button class="tab-btn" data-tab="skills">Skills</button>
+        <button class="tab-btn" data-tab="projects">Projects</button>
+        <button class="tab-btn" data-tab="experience">Experience</button>
+        <button class="tab-btn" data-tab="contact">Contact</button>
+      </div>
+    </div>
+  </header>
+
+  <main class="container">
+    <!-- Hero -->
+    <section class="hero">
+      <div class="card">
+        <div class="kicker">Junior Frontend Developer · TA @ Fasttrack Technology Academy</div>
+        <h1>Hi, I’m Anwar — I build clean, accessible UIs and ship fast.</h1>
+        <p class="muted">
+          I’m starting new projects like a Tuition Centre Management System (TCMS) and I love turning real problems into elegant web experiences. I teach, learn, and build — daily.
+        </p>
+        <div class="chips">
+          <span class="chip">HTML</span><span class="chip">CSS</span><span class="chip">JavaScript</span>
+          <span class="chip">React</span><span class="chip">Redux</span><span class="chip">Linux</span>
+        </div>
+        <div class="row">
+          <a class="btn" href="#contact" data-tab-jump="contact">Contact me</a>
+          <a class="btn secondary" href="#projects" data-tab-jump="projects">See projects</a>
+        </div>
+      </div>
+      <div class="card illustration">
+        <svg width="220" height="220" viewBox="0 0 220 220" fill="none" xmlns="http://www.w3.org/2000/svg">
+          <defs>
+            <linearGradient id="g1" x1="0" y1="0" x2="1" y2="1">
+              <stop offset="0%" stop-color="#60a5fa"/>
+              <stop offset="100%" stop-color="#22d3ee"/>
+            </linearGradient>
+          </defs>
+          <circle cx="110" cy="110" r="100" stroke="url(#g1)" stroke-width="4" opacity="0.6"/>
+          <g transform="translate(50,50)">
+            <rect x="0" y="40" width="120" height="60" rx="14" stroke="url(#g1)" stroke-width="3"/>
+            <rect x="10" y="50" width="60" height="10" rx="5" fill="#60a5fa" opacity="0.6"/>
+            <rect x="10" y="68" width="80" height="10" rx="5" fill="#22d3ee" opacity="0.6"/>
+            <circle cx="100" cy="70" r="8" fill="#34d399"/>
+          </g>
+        </svg>
+        <div class="muted" style="margin-top:8px">Always learning. Always shipping.</div>
+      </div>
+    </section>
+
+    <!-- ABOUT -->
+    <section id="about" role="tabpanel" data-active="true">
+      <div class="card" style="padding:22px">
+        <h2>About me</h2>
+        <p class="muted">
+          I’m <strong>Anwar Jimale</strong>, a Junior Frontend Web Developer and Teaching Assistant at Fasttrack Technology Academy.
+          I’m passionate about building modern, responsive, and accessible user interfaces with clean code.
+        </p>
+        <p class="muted">
+          I’m also a <strong>Youth Lead at Masjid Al-Tawhid</strong>, helping organize youth programs, mentoring, and community development activities.
+        </p>
+        <p class="muted">
+          Currently, I study at <strong>London Design & Engineering University Technical College (UTC)</strong>,
+          where I’m enhancing my technical and design knowledge to become a full-stack developer.
+        </p>
+      </div>
+    </section>
+
+    <!-- SKILLS -->
+    <section id="skills" role="tabpanel">
+      <div class="grid grid-3">
+        <div class="card project"><h3>Frontend</h3><p class="muted">HTML5, CSS3, JavaScript (ES6+), React, Redux, Tailwind CSS</p></div>
+        <div class="card project"><h3>Tools</h3><p class="muted">Git, Linux, VS Code, Node.js, npm, Postman</p></div>
+        <div class="card project"><h3>Learning</h3><p class="muted">TypeScript, Express.js, MySQL, MongoDB</p></div>
+      </div>
+    </section>
+
+    <!-- PROJECTS -->
+    <section id="projects" role="tabpanel">
+      <div class="grid grid-2">
+        <div class="card project">
+          <h3>Tuition Centre Management System (TCMS)</h3>
+          <p class="muted">A multi-tenant web platform for schools to manage courses, students, teachers, payments, and reports.</p>
+          <div class="row"><span class="badge">React</span><span class="badge">Node.js</span><span class="badge">MySQL</span></div>
+        </div>
+        <div class="card project">
+          <h3>Personal Portfolio</h3>
+          <p class="muted">This responsive portfolio site built with HTML, CSS, JS, and a React contact form.</p>
+          <div class="row"><span class="badge">React</span><span class="badge">EmailJS</span></div>
+        </div>
+      </div>
+    </section>
+
+    <!-- EXPERIENCE -->
+    <section id="experience" role="tabpanel">
+      <div class="card" style="padding:18px">
+        <div class="timeline">
+          <div class="t-item card">
+            <h3>Teaching Assistant – Fasttrack Technology Academy</h3>
+            <p class="muted">Helping students learn HTML, CSS, JavaScript, React, and Linux. Supporting lessons and coding bootcamps.</p>
+          </div>
+          <div class="t-item card">
+            <h3>Youth Lead – Masjid Al-Tawhid</h3>
+            <p class="muted">Organizing youth activities, mentoring programs, and community events promoting learning and leadership.</p>
+          </div>
+          <div class="t-item card">
+            <h3>Student – London Design & Engineering UTC</h3>
+            <p class="muted">Studying computer science and design to develop practical and creative problem-solving skills.</p>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- CONTACT -->
+    <section id="contact" role="tabpanel">
+      <div id="contact-root" class="card" style="padding:22px"></div>
+    </section>
+
+    <footer>
+      © <span id="year"></span> Anwar Jimale. Built with ❤️ using HTML, CSS, JS & React.
+    </footer>
+  </main>
+
+  <script src="https://unpkg.com/react@18/umd/react.production.min.js"></script>
+  <script src="https://unpkg.com/react-dom@18/umd/react-dom.production.min.js"></script>
+  <script src="./tabs.js"></script>
+  <script src="./contact.js"></script>
+</body>
+</html>
